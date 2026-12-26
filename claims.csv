@@ -1,0 +1,7 @@
+claim_id,insurer,amount,status
+1,Bayline,200,paid
+2,Bayline,350,denied
+3,Harbor,900,denied
+4,Harbor,120,paid
+5,Harbor,480,denied
+6,Evergreen,150,paid
