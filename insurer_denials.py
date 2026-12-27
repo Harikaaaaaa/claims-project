@@ -1,6 +1,6 @@
 import csv
 
-file = open("claims.csv")
+file = open("all_claims.csv")
 claims = list(csv.DictReader(file))
 
 total_by_insurer = {}
