@@ -1,0 +1,3 @@
+.venv/
+claims.duckdb
+.DS_Store
